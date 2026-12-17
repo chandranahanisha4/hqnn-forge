@@ -660,4 +660,9 @@ APA.
 
 ## Ethical Notice
 
-hqnn-forge is intended to support responsible academic, educational, and civilian research into hybrid quantum-classical machine learning. Please read our [Ethical Notice](ETHICAL_NOTICE.md) for the project's intended uses, contributor principles, and ethical expectations. The software remains licensed under Apache 2.0.
+hqnn-forge is intended to support responsible academic, educational, and civilian research into
+hybrid quantum-classical machine learning. The maintainers ask users and contributors to refrain
+from military, surveillance and dual-use applications. Please read our
+[Ethical Notice](https://github.com/hqnn-forge/hqnn-forge/blob/main/ETHICAL_NOTICE.md) for the
+project's intended uses, contributor principles, and ethical expectations. It is not a licence:
+the software remains licensed under Apache 2.0.
