@@ -69,13 +69,15 @@ Contributors should:
 
 Contributors remain responsible for the legality and appropriateness of their own contributions and activities.
 
-## 6. Disclaimer and Final Remarks
+## 6. Disclaimer
 
 This ethical notice describes the project's intended uses and community expectations. It is not a software licence, does not replace the repository's licence, and does not independently grant or remove any software rights.
 
 The Apache License 2.0 remains the sole licence governing hqnn-forge. Nothing in this notice changes, overrides, or restricts the permissions, conditions, or limitations established by that licence.
 
 The software is research software and is not a guarantee of model accuracy, performance, fitness for a particular application, or quantum advantage. Users are responsible for evaluating its suitability and validating results in their own contexts.
+
+## 7. Final Remarks
 
 hqnn-forge aims to support rigorous, reproducible research into hybrid quantum-classical machine learning. The project welcomes responsible contributions that advance scientific understanding, improve transparency, and encourage meaningful comparisons between quantum and classical approaches.
 
